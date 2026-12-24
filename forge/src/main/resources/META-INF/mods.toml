@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[${forgeMajor},)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="twincore"
+version="${modVersion}"
+displayName="Better Than Survival"
+logoFile="twincore.png"
+logoBlur=false
+description="Основа для исследования трёх измерений. Генерация миров и игровой процесс сохранены без изменений."
+
+[[dependencies.twincore]]
+modId="forge"
+mandatory=true
+versionRange="[${forgeVersion},)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.twincore]]
+modId="minecraft"
+mandatory=true
+versionRange="[${minecraftVersion}]"
+ordering="NONE"
+side="BOTH"

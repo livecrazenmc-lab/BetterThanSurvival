@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "twincore",
+  "version": "${modVersion}",
+  "name": "Better Than Survival",
+  "description": "Основа для исследования трёх измерений. Генерация миров и игровой процесс сохранены без изменений.",
+  "license": "All Rights Reserved",
+  "icon": "assets/twincore/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": ["dev.twincore.fabric.TwinCoreFabric"],
+    "client": ["dev.twincore.fabric.client.TwinCoreFabricClient"]
+  },
+  "depends": {
+    "fabricloader": ">=${fabricLoaderVersion}",
+    "minecraft": "=${minecraftVersion}",
+    "java": ">=${javaVersion}"
+  }
+}

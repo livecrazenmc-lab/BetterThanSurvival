@@ -1,0 +1,16 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.twincore.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FireBlockAccessor",
+    "BlockEntityTypeMixin",
+    "BoatSchemaMixin",
+    "CreativeTabMixin",
+    "LeafSmeltingMixin",
+    "OverworldBiomeMixin"
+  ],
+  "client": ["client.BoatRendererMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

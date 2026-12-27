@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_wood",
+    "count": 3
+  },
+  "category": "building",
+  "group": "bark",
+  "key": {
+    "W": "twincore:maple_log"
+  },
+  "pattern": [
+    "WW",
+    "WW"
+  ]
+}

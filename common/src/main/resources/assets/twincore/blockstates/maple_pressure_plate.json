@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "powered=false": {
+      "model": "twincore:block/maple_pressure_plate"
+    },
+    "powered=true": {
+      "model": "twincore:block/maple_pressure_plate_down"
+    }
+  }
+}

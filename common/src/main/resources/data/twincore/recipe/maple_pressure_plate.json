@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_pressure_plate",
+    "count": 1
+  },
+  "category": "redstone",
+  "group": "wooden_pressure_plate",
+  "key": {
+    "W": "twincore:maple_planks"
+  },
+  "pattern": [
+    "WW"
+  ]
+}

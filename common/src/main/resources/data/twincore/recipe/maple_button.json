@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "twincore:maple_button",
+    "count": 1
+  },
+  "category": "redstone",
+  "group": "wooden_button",
+  "ingredients": [
+    "twincore:maple_planks"
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "twincore:block/maple_log",
+    "side": "twincore:block/maple_log"
+  }
+}

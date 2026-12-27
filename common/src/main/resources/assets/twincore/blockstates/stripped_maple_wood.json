@@ -1,0 +1,16 @@
+{
+  "variants": {
+    "axis=x": {
+      "model": "twincore:block/stripped_maple_wood",
+      "x": 90,
+      "y": 90
+    },
+    "axis=y": {
+      "model": "twincore:block/stripped_maple_wood"
+    },
+    "axis=z": {
+      "model": "twincore:block/stripped_maple_wood",
+      "x": 90
+    }
+  }
+}

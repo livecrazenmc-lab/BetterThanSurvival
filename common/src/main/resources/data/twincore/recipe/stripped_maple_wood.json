@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:stripped_maple_wood",
+    "count": 3
+  },
+  "category": "building",
+  "group": "bark",
+  "key": {
+    "W": "twincore:stripped_maple_log"
+  },
+  "pattern": [
+    "WW",
+    "WW"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "required": true,
+  "minVersion": "0.8.7",
+  "package": "dev.twincore.fabric.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["RegistryMixin", "GrovePackMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

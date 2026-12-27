@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_trapdoor",
+    "count": 2
+  },
+  "category": "redstone",
+  "group": "wooden_trapdoor",
+  "key": {
+    "W": "twincore:maple_planks"
+  },
+  "pattern": [
+    "WWW",
+    "WWW"
+  ]
+}

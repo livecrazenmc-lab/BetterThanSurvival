@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_shelf",
+    "count": 6
+  },
+  "group": "shelf",
+  "key": {
+    "W": "twincore:stripped_maple_log"
+  },
+  "pattern": [
+    "WWW",
+    "   ",
+    "WWW"
+  ]
+}

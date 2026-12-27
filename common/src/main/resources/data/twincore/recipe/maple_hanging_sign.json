@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_hanging_sign",
+    "count": 6
+  },
+  "group": "wooden_hanging_sign",
+  "key": {
+    "W": "twincore:stripped_maple_log",
+    "X": "minecraft:iron_chain"
+  },
+  "pattern": [
+    "X X",
+    "WWW",
+    "WWW"
+  ]
+}

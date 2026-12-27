@@ -8,7 +8,7 @@ version="${modVersion}"
 displayName="Better Than Survival"
 logoFile="twincore.png"
 logoBlur=false
-description="Основа для исследования трёх измерений. Генерация миров и игровой процесс сохранены без изменений."
+description="Исследуйте Янтарную рощу, выращивайте морошку и стройте из кленовой древесины."
 
 [[dependencies.twincore]]
 modId="forge"

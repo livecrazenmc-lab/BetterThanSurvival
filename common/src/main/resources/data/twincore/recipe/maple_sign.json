@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_sign",
+    "count": 3
+  },
+  "group": "wooden_sign",
+  "key": {
+    "W": "twincore:maple_planks",
+    "X": "minecraft:stick"
+  },
+  "pattern": [
+    "WWW",
+    "WWW",
+    " X "
+  ]
+}

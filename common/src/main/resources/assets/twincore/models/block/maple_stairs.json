@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/stairs",
+  "textures": {
+    "bottom": "twincore:block/maple_planks",
+    "side": "twincore:block/maple_planks",
+    "top": "twincore:block/maple_planks"
+  }
+}

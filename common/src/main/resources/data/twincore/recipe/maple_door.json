@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "result": {
+    "id": "twincore:maple_door",
+    "count": 3
+  },
+  "category": "redstone",
+  "group": "wooden_door",
+  "key": {
+    "W": "twincore:maple_planks"
+  },
+  "pattern": [
+    "WW",
+    "WW",
+    "WW"
+  ]
+}

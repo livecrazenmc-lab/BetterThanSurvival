@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "twincore:block/maple_slab"
+    },
+    "type=double": {
+      "model": "twincore:block/maple_planks"
+    },
+    "type=top": {
+      "model": "twincore:block/maple_slab_top"
+    }
+  }
+}

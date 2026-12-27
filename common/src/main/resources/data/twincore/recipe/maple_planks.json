@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "twincore:maple_planks",
+    "count": 4
+  },
+  "category": "building",
+  "group": "planks",
+  "ingredients": [
+    "#twincore:maple_logs"
+  ]
+}

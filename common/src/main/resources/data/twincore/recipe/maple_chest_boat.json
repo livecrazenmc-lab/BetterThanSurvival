@@ -1,0 +1,12 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "result": {
+    "id": "twincore:maple_chest_boat",
+    "count": 1
+  },
+  "group": "chest_boat",
+  "ingredients": [
+    "twincore:maple_boat",
+    "minecraft:chest"
+  ]
+}

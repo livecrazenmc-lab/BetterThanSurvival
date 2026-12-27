@@ -1,0 +1,32 @@
+{
+  "parent": "minecraft:recipes/root",
+  "criteria": {
+    "has_maple_leaves": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": "twincore:maple_leaves"
+          }
+        ]
+      }
+    },
+    "unlocked": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipes": "twincore:maple_leaf_litter"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_maple_leaves",
+      "unlocked"
+    ]
+  ],
+  "rewards": {
+    "recipes": [
+      "twincore:maple_leaf_litter"
+    ]
+  }
+}
